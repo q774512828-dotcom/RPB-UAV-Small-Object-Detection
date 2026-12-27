@@ -1,4 +1,4 @@
-# RPB: Resource-Efficient UAV Small-Object Detection
+# RPB: Resource-Aware UAV Small-Object Detection for Sustainable Aerial Monitoring
 
 Official repository for the manuscript:
 
